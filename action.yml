@@ -1,0 +1,7 @@
+name: Owned SHA256 pin fixture
+description: Inert marker for owned pin test
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo OWNED_SHA_ACTION_A_20261204
