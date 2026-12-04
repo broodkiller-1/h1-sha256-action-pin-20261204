@@ -7,5 +7,5 @@ jobs:
   marker:
     runs-on: ubuntu-latest
     steps:
-      - name: OWNED_SHA256_REUSE_A_mx8tn9ez
-        run: echo OWNED_SHA256_REUSE_A_mx8tn9ez
+      - name: OWNED_SHA256_REUSE_B_mx8tn9ez
+        run: echo OWNED_SHA256_REUSE_B_mx8tn9ez
