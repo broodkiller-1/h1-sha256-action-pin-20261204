@@ -4,4 +4,4 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo OWNED_SHA_ACTION_A_20261204
+      run: echo OWNED_SHA_ACTION_B_20261204
